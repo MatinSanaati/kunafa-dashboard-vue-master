@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kunafa Dashboard Vue
 
 [![Vue](https://img.shields.io/badge/Vue-3.3-4FC08D?logo=vuedotjs)](https://vuejs.org/)
@@ -308,3 +309,6 @@ Kunafa Dashboard Vue is licensed under the [MIT License](https://opensource.org/
 ## Community
 
 Join to [Kunafa Community in Telegram](https://t.me/+5_Xh_V1p0HkyNDc0).
+=======
+# kunafa-dashboard-vue-master
+>>>>>>> dbc5b1af5f8a94a1331110bdff7a637963e36802
